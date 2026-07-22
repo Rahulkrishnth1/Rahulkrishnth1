@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋 I'm Rahul Krishnith
 
-<!--
-**Rahulkrishnth1/Rahulkrishnth1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Artificial Intelligence & Data Science
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Currently working on AI-powered applications and backend development
+- 🌱 Learning AI, Machine Learning, Deep Learning, and Digital Marketing
+- 💻 Interested in Full Stack AI Development
+- 🎯 Goal: Become an AI Engineer & Freelancer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Python
+- Java
+- JavaScript
+- React
+- Node.js
+- FastAPI
+- Docker
+- PostgreSQL
+- Git & GitHub
+- TensorFlow
+- Scikit-learn
+
+## 📌 Projects
+- 🤖 AI Stock Price Prediction using LSTM & ARIMA
+- 🧠 Brain Tumor Prediction
+- 🔐 AI Cyber Security Assistant
+- 📊 AI Marketing Campaign Coordinator
+- 👨‍💼 AI Onboarding Coordinator
+
+## 📫 Connect with Me
+- GitHub: https://github.com/Rahulkrishnth1
+- LinkedIn: (Add your LinkedIn link)
+
+---
+⭐ Thanks for visiting my profile!
