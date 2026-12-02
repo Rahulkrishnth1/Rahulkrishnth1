@@ -73,7 +73,7 @@ Worked on **AISA (AI Intelligent System Assistant)**, an enterprise AI platform.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/Rahulkrishnth1
-- LinkedIn: *(Add your LinkedIn profile here)*
+- LinkedIn: https://www.linkedin.com/in/rahul-krishnith-3a07b5291/?skipRedirect=true
 
 ---
 
